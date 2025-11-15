@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Form Validation with Regex — Learning Project</title>
+  <!-- <link rel="stylesheet" href="css/styles.css" /> -->
+   <style>
+    :root{
+  --ok: #1e9b4a; /* green */
+  --bad: #d64545; /* red */
+  --muted: #666;
+  --bg: #f7f7f8;
+  --card: #fff;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:#111;
+  padding:24px;
+}
+.container{
+  max-width:720px;
+  margin:0 auto;
+  background:var(--card);
+  padding:24px;
+  border-radius:12px;
+  box-shadow:0 6px 20px rgba(20,20,30,0.06);
+}
+h1{margin:0 0 8px 0}
+.lead{margin:0 0 18px 0;color:var(--muted)}
+
+form label{
+  display:block;
+  margin-bottom:16px;
+  position:relative;
+}
+input{
+  display:block;
+  width:100%;
+  padding:10px 38px 10px 10px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  font-size:15px;
+  outline:none;
+  transition:border-color .18s, box-shadow .18s;
+}
+input:focus{box-shadow:0 0 0 4px rgba(30,155,74,0.06)}
+
+.status{
+  position:absolute;
+  right:10px;
+  top:50%;
+  transform:translateY(-50%);
+  width:24px;height:24px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+  border-radius:50%;
+  opacity:0.95;
+}
+
+/* valid / invalid states */
+input.valid{ border-color:var(--ok); box-shadow:0 0 0 4px rgba(30,155,74,0.06); }
+input.invalid{ border-color:var(--bad); box-shadow:0 0 0 4px rgba(214,69,69,0.06); }
+
+.status.valid{ background:var(--ok); color:white; }
+.status.invalid{ background:var(--bad); color:white; }
+
+/* checkmark and X using pseudo-text */
+.status.valid::after{ content:"✓"; font-size:14px; }
+.status.invalid::after{ content:"✕"; font-size:14px; }
+
+.hint{ font-size:13px; color:var(--muted); margin-top:6px; min-height:18px; }
+
+/* submit button */
+button{
+  display:inline-block;
+  padding:10px 18px;
+  background:#2463ff;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+button:disabled{ opacity:0.6; cursor:not-allowed; }
+
+/* small responsive tweak */
+@media (max-width:520px){
+  .container{padding:16px}
+}
+    
+   </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Form Validation (Regex Practice)</h1>
+    <p class="lead">Type into each field to see live regex validation feedback.</p>
+
+    <form id="signupForm" novalidate>
+      <label>
+        Username
+        <input id="username" name="username" type="text" placeholder="e.g. user_123" required />
+        <span class="status" aria-hidden="true"></span>
+        <div class="hint" id="usernameHint"></div>
+      </label>
+
+      <label>
+        Password
+        <input id="password" name="password" type="password" placeholder="At least 8 chars, 1 upper, 1 digit, 1 special" required />
+        <span class="status" aria-hidden="true"></span>
+        <div class="hint" id="passwordHint"></div>
+      </label>
+
+      <label>
+        Phone
+        <input id="phone" name="phone" type="tel" placeholder="+919876543210 or 9876543210" />
+        <span class="status" aria-hidden="true"></span>
+        <div class="hint" id="phoneHint"></div>
+      </label>
+
+      <label>
+        Website (URL)
+        <input id="url" name="url" type="url" placeholder="https://example.com" />
+        <span class="status" aria-hidden="true"></span>
+        <div class="hint" id="urlHint"></div>
+      </label>
+
+      <label>
+        Email
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        <span class="status" aria-hidden="true"></span>
+        <div class="hint" id="emailHint"></div>
+      </label>
+
+      <button id="submitBtn" type="submit">Submit</button>
+    </form>
+
+    <section class="testcases">
+      <h2>Quick Test Cases</h2>
+      <p>Try these inputs to confirm behavior (listed above for each field).</p>
+    </section>
+  </main>
+
+  <script src="./form.js"></script>
+</body>
+</html>

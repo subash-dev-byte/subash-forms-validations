@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <!-- <style>
+            body{font-family:Arial, Helvetica, sans-serif;margin:0;background:#f3f6fb}
+            .form-container{min-height:calc(100vh - 2rem);display:flex;align-items:center;justify-content:center;padding:1rem}
+            .card{background:#fff;padding:1.5rem;border-radius:10px;box-shadow:0 8px 24px rgba(16,24,40,0.08);max-width:420px;width:100%}
+            .card h2{margin:0 0 0.75rem 0;text-align:center}
+            .form-group{display:flex;flex-direction:column;margin-bottom:0.75rem}
+            label{font-size:0.9rem;margin-bottom:0.35rem;color:#222}
+            input{padding:0.6rem;border:1px solid #d0d7de;border-radius:6px;font-size:1rem}
+            .button{display:block;width:100%;padding:0.7rem;background:#0aa6ff;color:#fff;border:0;border-radius:6px;font-weight:600;cursor:pointer}
+            .error{color:#b00020;font-size:0.9rem;display:none;margin-top:0.5rem}
+            @media (max-width:420px){.card{padding:1rem;border-radius:8px}}
+        </style> -->
+</head>
+<body>
+        <!-- <div class="form-container">
+            <div class="card" role="region" aria-labelledby="login-title">
+                <h2 id="login-title">Login</h2>
+                <form id="loginForm" novalidate>
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input id="username" name="username" type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm">Confirm password</label>
+                        <input id="confirm" name="confirm" type="password" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <a href="./index.html" class="button">Login</a>
+                    </div>
+                    <div class="error" id="formError" role="alert"></div>
+                </form>
+            </div>
+        </div> -->
+    <!-- 
+            <script>
+                document.addEventListener('DOMContentLoaded', function(){
+                    const form = document.getElementById('loginForm');
+                    const pwd = document.getElementById('password');
+                    const confirm = document.getElementById('confirm');
+                    const err = document.getElementById('formError');
+                    form.addEventListener('submit', function(e){
+                        e.preventDefault();
+                        err.style.display = 'none';
+                        if(pwd.value !== confirm.value){
+                            err.textContent = 'Passwords do not match';
+                            err.style.display = 'block';
+                            return;
+                        }
+                        // Demo submit action - replace with real auth call as needed
+                        console.log('Submitted:', {username: form.username.value, email: form.email.value});
+                        alert('Login submitted (demo)');
+                        form.reset();
+                    });
+                });
+            </script> -->
+
+
+        <script src="./dom_3.js"></script>
+</body>
+</html>

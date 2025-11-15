@@ -1,0 +1,216 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        --nav-bg: #222;
+        --nav-text: #fff;
+        --accent: #0af;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+      }
+      .site-nav {
+        background: var(--nav-bg);
+        color: var(--nav-text);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.5rem 1rem;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+      .site-nav .brand {
+        font-weight: 700;
+      }
+      .site-nav .links {
+        display: flex;
+        gap: 1rem;
+      }
+      .site-nav a {
+        color: var(--nav-text);
+        text-decoration: none;
+        padding: 0.35rem;
+        border-radius: 4px;
+      }
+      .site-nav a.active,
+      .site-nav a:hover {
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--accent);
+      }
+      .menu-toggle {
+        display: none;
+        background: none;
+        border: 0;
+        color: var(--nav-text);
+        font-size: 1.25rem;
+      }
+      @media (max-width: 600px) {
+        .site-nav .links {
+          display: none;
+          flex-direction: column;
+          background: var(--nav-bg);
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 100%;
+          padding: 0.5rem 1rem;
+        }
+        .menu-toggle {
+          display: block;
+        }
+        .site-nav.open .links {
+          display: flex;
+        }
+      }
+      /* small helper to give page content breathing room under sticky nav */
+      main {
+        padding: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+a <h1 id="name">subash chandra bose</h1>
+        <h1 id="name">subash </h1>
+
+<p class="some">some text 2</p>
+        <p class="some">some text 3</p>
+        <p class="other">some text 4</p> -->
+
+<!-- <p class="name" >
+    subash chandra
+  <h1 style="display:none">subash</h1>
+</p> -->
+
+<!-- <p id="demo">
+  Visible text
+  <span style="display:none">Hidden text</span>
+</p> -->
+
+<!-- <script>
+  let para = document.getElementById("demo");
+  console.log("innerText:", para.innerText);
+  console.log("textContent:", para.textContent);
+</script> -->
+
+<!-- <button id="modes">light mode</button> -->
+
+<!-- <button id="get">subash</button>
+
+    <div
+      style="
+        width: 600px;
+        height: 300px;
+        background-color: bisque;
+        margin-top: 80px;
+        margin-left: 30%;
+      "
+      id="div_conatiner"
+    >
+      <div
+        style="
+          width: 300px;
+          height: 100px;
+          background-color: yellow;
+          margin-left: 10px;
+          padding-top: 40px;
+        "
+        id="div_2"
+      ></div>
+    </div> -->
+<!-- <button onclick="get()">subash</button> -->
+
+<!-- <script src="./dom_1.js"></script> -->
+
+<!-- <div style="width:600px;height:300px;background-color: green;margin-top: 50px;"  id="div_1">
+      <div style="width:300px;height:100px;background-color:yellow;"></div>
+    </div>
+   <p id="count1">count:0</p>
+   <div style="width:600px;height:300px;background-color: red;margin-top: 50px;" id="div_2">
+      <div style="width:300px;height:100px;background-color:black  ;"></div>
+    </div>
+  <p id="count2">count:0</p> -->
+
+<!-- <nav class="site-nav" aria-label="Main navigation">
+      <div class="brand">My Page</div>
+      <button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        ☰
+      </button>
+      <div class="links" id="nav-links">
+        <a href="#" class="active" data-target="home">Home</a>
+        <a href="#" data-target="examples">Examples</a>
+        <a href="#" data-target="about">About</a>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home">
+        <h2>Home</h2>
+        <p>Welcome — use the menu to navigate sections.</p>
+      </section>
+      <section id="examples">
+        <h2>Examples</h2>
+        <p>Example content can go here.</p>
+      </section>
+      <section id="about">
+        <h2>About</h2>
+        <p>About content can go here.</p>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const nav = document.querySelector(".site-nav");
+        const btn = document.querySelector(".menu-toggle");
+        const links = document.getElementById("nav-links");
+        if (btn) {
+          btn.addEventListener("click", () => {
+            nav.classList.toggle("open");
+            btn.setAttribute(
+              "aria-expanded",
+              String(nav.classList.contains("open"))
+            );
+          });
+        }
+        if (links) {
+          links.addEventListener("click", (e) => {
+            if (e.target.tagName !== "A") return;
+            links
+              .querySelectorAll("a")
+              .forEach((a) => a.classList.remove("active"));
+            e.target.classList.add("active");
+            const tgt = e.target.dataset.target;
+            const el = document.getElementById(tgt);
+            if (el) el.scrollIntoView({ behavior: "smooth" });
+            if (nav.classList.contains("open")) {
+              nav.classList.remove("open");
+              if (btn) btn.setAttribute("aria-expanded", "false");
+            }
+          });
+        }
+      })();
+    </script> -->
+
+<!-- <script src="./dom_2.js"></script> -->
+
+<!-- <button id="btn-1" style="padding:20px;background-color: black;color:white;margin-left: 40%;margin-top: 10%;">testing</button> -->
+
+<!-- 
+ <script src="./dom_3.js"></script>
+ </body>
+</html> -->
+
+
+
+
+
+
